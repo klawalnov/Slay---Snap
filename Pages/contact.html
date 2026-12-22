@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Slay & Snap Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script src="../script.js" defer></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-wrap">
+    <div class="brand"><span class="mark"></span>Slay & Snap Studio</div>
+ <nav class="pages" id="pagesNav">
+      <button data-page="home" ><a href="../Pages/home.html">Home</a></button>
+      <button data-page="product"><a href="../Pages/product.html">Product</a></button>
+      <button data-page="contact"><a href="../Pages/contact.html">Contact</a></button>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page active" id="page-contact">
+    <div class="page-head">
+      <div class="eyebrow">Find us</div>
+      <h1>Contact</h1>
+      <p>Questions about a package, a gift certificate, or a group wellness day — reach us any of these ways.</p>
+    </div>
+
+    <div class="contact-layout">
+      <div class="contact-info">
+        <h3>Studio details</h3>
+        <div class="info-block">
+          <div class="label">Address</div>
+          <div class="val">No 9, Ijero Road Ebutte Metta West <br>Lagos</div>
+        </div>
+        <div class="info-block">
+          <div class="label">Hours</div>
+          <div class="val">Tue–Sat, 10am–6pm<br>Sunday 12pm - 8pm<br>Closed Monday</div>
+        </div>
+        <div class="info-block">
+          <div class="label">Phone</div>
+          <div class="val">(+234) 906-934-5861</div>
+        </div>
+        <div class="info-block">
+          <div class="label">Email</div>
+          <div class="val">hello@bloomandlens.studio</div>
+        </div>
+        <!-- ⭐ CHANGE START: real Google map -->
+        <div class="map-block">
+          <iframe title="Map to Slay &amp; Snap Studio" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=9+Ijero+Road,+Ebute+Metta+West,+Lagos,+Nigeria&output=embed"></iframe>
+        </div>
+        <!-- ⭐ CHANGE END -->
+      </div>
+
+      <div class="contact-form">
+        <h3>Send a message</h3>
+        <p style="font-size:13px;color:var(--muted);margin:-8px 0 18px;">
+          Fill this in, then choose how you'd like to send it — no account or sign-in needed.
+        </p>
+        <form id="contactForm" onsubmit="return false;">
+          <div class="field-row">
+            <div class="field">
+              <label for="cName">Name</label>
+              <input id="cName" type="text" required>
+            </div>
+            <div class="field">
+              <label for="cEmail">Email</label>
+              <input id="cEmail" type="email" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cSubject">Subject</label>
+            <select id="cSubject">
+              <option>General question</option>
+              <option>Job Application</option>
+              <option>Enquiry</option>
+              <option>Booking</option>
+              <option>Home Service</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cMsg">Message</label>
+            <textarea id="cMsg" rows="4" required></textarea>
+          </div>
+
+          <div class="contact-send-actions">
+            <button type="button" id="sendWhatsApp" class="btn btn-primary">Send via WhatsApp</button>
+            <button type="button" id="sendEmail" class="btn btn-outline">Send via Email</button>
+          </div>
+          <div class="confirm-note" id="contactConfirm">Opening your message now…</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="footer-wrap">
+    <span>© 2026 Slay & Snap Studio</span>
+    <span>No 9, Ijero Road Ebutte Metta West Lagos  · Tue–Sat 10–6 . Sun 12–8</span>
+  </div>
+</footer>
+
+</body>
+</html>
